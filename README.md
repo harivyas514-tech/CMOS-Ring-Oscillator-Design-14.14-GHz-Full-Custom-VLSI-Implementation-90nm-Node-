@@ -26,10 +26,10 @@ A ring oscillator is built from an odd number of inverters connected in a closed
 |---|---|
 | Technology Node | 90nm (layout) / 120nm (delay model) |
 | Supply Voltage (V_DD) | 1.2 V |
-| NMOS sizing | W = 0.6 µm, L = 0.12 µm |
-| PMOS sizing | W = 1.5–1.8 µm, L = 0.12 µm (W_p/W_n ≈ 2.5–3) |
-| Oscillation Period (T) | 33 ps |
-| Simulated Frequency | 30.3 GHz |
+| NMOS sizing | W = 0.4 µm, L = 0.1 µm |
+| PMOS sizing | W = 1µm, L = 0.1 µm (W_p/W_n ≈ 2.5–3) |
+| Oscillation Period (T) | 70.3 ps |
+| Simulated Frequency | 14.14 GHz |
 | Theoretical Frequency | 25.2 GHz |
 | Avg. Propagation Delay | 5 ps |
 | Power Consumption | 0.637 mW |
