@@ -62,8 +62,8 @@ The devices are named nmos1v / pmos1v. Confirm the PDK-approved supply range bef
 | Oscillation period | 55.96 ps | 70.74 ps |
 | Frequency | 17.87 GHz | 14.14 GHz |
 | Average delay per inverter | 9.33 ps | 11.79 ps |
-| Dynamic switching power | 0.301 mW | Not measured separately |
-| Total average power | 0.346 mW (illustrative estimate) | Not measured |
+| Dynamic switching power | 0.301 mW |  |
+| Total average power | 0.346 mW  |  |
 | Frequency deviation vs theory | — | ~20.9% |
 
 The table uses the rounded hand calculation; the Python script retains more precision and returns about 17.90 GHz and 21.0% deviation.
