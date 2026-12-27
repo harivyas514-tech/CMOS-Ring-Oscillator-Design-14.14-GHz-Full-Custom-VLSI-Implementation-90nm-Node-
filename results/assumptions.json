@@ -1,0 +1,15 @@
+{
+  "stages": 3,
+  "supply_v": 1.2,
+  "channel_length_um": 0.1,
+  "external_load_ff": 1.0,
+  "oxide_thickness_nm": 2.3,
+  "bulk_oxide_relative_permittivity": 3.9,
+  "nmos": {"width_um": 0.4, "threshold_v": 0.3, "mobility_cm2_vs": 200, "vsat_cm_s": 10000000},
+  "pmos": {"width_um": 1.0, "threshold_v": 0.3, "mobility_cm2_vs": 60, "vsat_cm_s": 7000000},
+  "overlap_allowance_ff": 0.42,
+  "junction_allowance_ff": 0.84,
+  "interconnect_allowance_ff": 0.20,
+  "extra_power_fraction": 0.15,
+  "illustrative_supply_current_ua": 230
+}

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store
+*.log
+*.raw/
+psf/
+psfbin/
+spectre.out
+netlist/
+*.lck
+*.cdslck
+cds.lib
+lib.defs
+*.key
+.env
